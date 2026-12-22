@@ -1,6 +1,6 @@
 ---
 name: animacao-25d-3d
-description: Produza, dirija, renderize ou audite vídeos animados 2,5D com personagens gráficos em cenário 3D, animação 3D completa, curtas narrados com zoom guiado pela ação, rigs e sincronização labial. Use para estilo RicksClips, WinkLore, Remotion com Three.js, cenas WebGL ou Blender EEVEE, verticais ou horizontais, de qualquer duração. Para pedidos só de história ou só de voz, encaminhe à especialidade correspondente. Respeite a escolha explícita de outra skill de recortes 2,5D.
+description: Produza, dirija, renderize ou audite vídeos animados 2,5D com personagens gráficos em cenário 3D, animação 3D completa, curtas narrados com zoom guiado pela ação, rigs e sincronização labial. Use para estilo RicksClips, WinkLore, Remotion com Three.js, cenas WebGL ou Blender EEVEE, verticais ou horizontais, de qualquer duração. Integre ideia, roteiro, vozes ElevenLabs e vídeo animado. Encaminhe pedidos só de história ou voz à especialidade correspondente. Respeite a escolha explícita de outra skill de recortes 2,5D.
 ---
 
 # Animação 2,5D e 3D
@@ -10,7 +10,7 @@ Comece pela ação que o espectador deve perceber. Faça uma versão original, c
 ## Escolha antes de construir
 
 1. Identifique objetivo, idade do público, duração, formatos, estilo, época, referência, ativos, áudio e restrições. Reaproveite informações dadas. Em modo lote, reúna as dúvidas imprescindíveis em um envio. Decida detalhes reversíveis e relate as escolhas. Se a tarefa for uma auditoria, trabalhe em cópia, sem alterar originais.
-2. Se houver roteiro ou pré-produção do Motor de histórias, aproveite cenas, intenções e viradas. Se o pedido terminar no roteiro, use essa especialidade e pare ali. Para o fluxo legado Sen Yapardın explicitamente solicitado, preserve essa escolha. Para voz isolada, use a skill de voz.
+2. Para vídeo narrativo, leia o [fluxo integrado](../direcao-de-vozes-elevenlabs/references/fluxo.md). Se a entrada é uma ideia, use o [Motor de histórias](../motor-de-historias/SKILL.md) antes dos planos. Aproveite roteiro e cenas existentes. Para narração ou diálogo, leia [Direção de vozes](../direcao-de-vozes-elevenlabs/SKILL.md) antes de escolher vozes. Continue do ponto já concluído até a entrega solicitada. Pare no roteiro ou áudio se esse for o pedido. Preserve o fluxo legado Sen Yapardın quando solicitado.
 3. Para narração acelerada com figuras desenhadas num cenário espacial, comece por **WebGL**. O projeto Web funciona sem Blender. Para foco em pele, pesos, pelos, animação de quadrúpedes, sombras complexas ou entrega .blend, prefira **Blender**. Para misturar, use um mesmo mapa de direção em ambas as rotas ou exporte um GLB validado. No mesmo plano, fixe um renderizador final. Compare um trecho de maior risco quando a decisão for incerta.
 4. Leia [execução](references/execucao.md) para iniciar uma pasta limpa e escolher dependências. Consulte [direção](references/direcao.md) ao planejar e [som e revisão](references/revisao.md) antes de animar a fala e exportar. Veja [ensaios](references/ensaios.md) para custos e ressalvas.
 
@@ -34,7 +34,7 @@ Comece pela ação que o espectador deve perceber. Faça uma versão original, c
 
 - Comece com espaço ao redor da figura. Deixe o olhar, a ponta de um objeto ou o som conduzir uma aproximação. Chegue ao alvo a tempo de ler o detalhe. Volte para a consequência. Use curvas contínuas e evite tremor artificial. Faça outra composição para a segunda orientação.
 - Coloque contraluz ou contraste suficiente para separar a silhueta, sombras coerentes sob pés e ferramentas e luz motivada por janelas ou luminárias. Teste materiais na distância final.
-- Aceite voz existente por personagem, intervalos e metadados. Ao conectar ElevenLabs no futuro, trate geração como etapa separada. Registre tomadas e alinhe fala, gestos, efeitos e legendas. Confira início, meio e fim com os arquivos finais.
+- Para obra falada, preserve tomadas aprovadas e o narrador universal definido na Direção de vozes. Sincronize as mudanças de interpretação pelo áudio ouvido. Exclua as tags de legendas e marcas de boca. Execute a validação integrada de produção antes da renderização final. Atualize gestos, bocas, efeitos, legendas e cortes pelos tempos do áudio real. Confira início, meio e fim. Se a voz faltar, avance no bloqueio e deixe explícito o que falta antes de chamar o vídeo de final.
 
 ### 4. Revisar e entregar
 

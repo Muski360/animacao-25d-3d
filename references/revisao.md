@@ -2,7 +2,7 @@
 
 ## Contrato de voz local
 
-A produção pode começar com áudio temporário ou arquivos existentes. Para ElevenLabs, reutilize uma tomada já aprovada quando disponível. Solicite geração ao conector ou à skill de vozes apenas quando fizer parte do pedido. Exporte WAV ou MP3 por falante, a identificação da tomada, idioma, versão, texto e dados de alinhamento. Não guarde credenciais no projeto. O script abaixo só lê arquivos locais.
+A produção pode começar com áudio temporário ou arquivos existentes. Para ElevenLabs, reutilize uma tomada já aprovada quando disponível. Use a [Direção de vozes](../../direcao-de-vozes-elevenlabs/SKILL.md) para elenco, testes controlados e geração solicitada. Em vídeo narrativo falado siga o [fluxo comum](../../direcao-de-vozes-elevenlabs/references/fluxo.md) para gerar cues.json e conferir o projeto. Os comandos e ativos de Oficina abaixo são apenas exemplos locais. Exporte WAV ou MP3 por falante, a identificação da tomada, idioma, versão, texto e dados de alinhamento. Não guarde credenciais no projeto. O script abaixo só lê arquivos locais.
 
 ```powershell
 & $py -X utf8 "$sk/scripts/voice.py" cases/Oficina-cues.json cases/Oficina
@@ -30,6 +30,12 @@ Recrie o .blend afetado a partir de cases/oficina3.py se o projeto usar EEVEE. P
 - mouth contém pares [abertura, arredondamento]. A estimativa usa volume, intervalos e uma aproximação ortográfica. Inspecione /p b m/ fechados, /o u/ arredondados, /a/ abertos, dentes, pausa e respiração. Se houver alinhamento fonético, converta visemas para controls, com first e last inclusivos a partir de 1. Mais canais faciais exigem ampliar o mapeamento do rig. Os valores manuais têm prioridade. Preserve a decisão em JSON.
 - Faça legenda a partir da fala efetivamente ouvida. Separe pausas, limite linhas à zona segura, evite oclusão de mãos, rostos e evidências. Revise tempos e texto em cada orientação. Use música e ambientes para situar a ação e priorize a inteligibilidade. Verifique pico verdadeiro, ruído, respiração e loudness no master. Nenhuma normalização simples substitui essa escuta.
 - Ao trocar uma tomada, recalcule marcas em project.json e o início de cada gesto, áudio mestre, legenda e bocas dependentes. Renderize o intervalo que mudou com margem para os dois lados. Revalide a junção em velocidade real.
+
+## Mudanças de interpretação
+
+Siga as [transições de interpretação](../../direcao-de-vozes-elevenlabs/references/interpretacao.md). Escute a fala inteira antes de marcar a mudança. Vincule o gesto à palavra ou respiração real e deixe espaço para a reação. Uma tag não ocupa tempo na linha de edição. Use somente as palavras audíveis em `words` e no SRT. Não anime uma boca para a narração fora de quadro.
+
+Confira a projeção antes e depois da virada, primeiro com voz isolada e depois na mixagem. Se a voz cair para sussurro ou perder clareza sem pedido explícito, reveja a tomada na direção de voz. Se a música encobrir uma fala clara, ajuste a música. Não corrija a atuação trocando o narrador.
 
 ## O que verificar
 

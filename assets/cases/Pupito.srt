@@ -1,0 +1,7 @@
+1
+00:00:00,250 --> 00:00:02,570
+Me passa a bola. Tenho uma ideia.
+
+2
+00:00:04,100 --> 00:00:07,540
+Pronto! Agora eu passo pra você, e você passa pra mim.

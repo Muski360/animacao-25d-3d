@@ -1,0 +1,1 @@
+{"name": "Fuba", "cameras": {"V": "Vertical", "H": "Horizontal"}, "audio": "Fuba.wav", "watch": ["Cabe\u00e7a", "Voz", "Bola listrada", "P\u00e9", "P\u00e9.001"], "out": "../results", "jobs": [["V", 360], ["H", 360], ["V", 720], ["H", 720], ["V", 32], ["H", 32], ["V", 64], ["H", 64]]}

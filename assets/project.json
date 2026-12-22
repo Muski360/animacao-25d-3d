@@ -1,0 +1,70 @@
+{
+  "name": "Oficina do cuco",
+  "fps": 30,
+  "frames": 240,
+  "formats": [
+    "V",
+    "H"
+  ],
+  "assets": {
+    "elenco": "Lia e mestre r1",
+    "sala": "Oficina r1",
+    "relogio": "Mostrador aberto r2"
+  },
+  "words": {
+    "lia1.0": {
+      "text": "De",
+      "start": 0.44
+    },
+    "lia2.0": {
+      "text": "Tenho",
+      "start": 6.39
+    }
+  },
+  "shots": [
+    {
+      "id": "S01-P01",
+      "first": 1,
+      "last": 240,
+      "purpose": "Seguir o olhar de Lia e revelar o biscoito",
+      "assets": [
+        "elenco",
+        "sala",
+        "relogio"
+      ],
+      "in": {
+        "migalha": "entre os dentes",
+        "biscoito": "à vista"
+      },
+      "out": {
+        "migalha": "na base",
+        "biscoito": "escondido"
+      },
+      "cameras": {
+        "V": "Vertical",
+        "H": "Horizontal"
+      },
+      "beats": [
+        {
+          "word": "lia1.0",
+          "action": "pergunta"
+        },
+        {
+          "at": 2.95,
+          "action": "aponta"
+        },
+        {
+          "at": 4.37,
+          "action": "trava"
+        },
+        {
+          "word": "lia2.0",
+          "action": "reação"
+        }
+      ],
+      "lighting": "Sol lateral e luminárias âmbar",
+      "audio": "Oficina.wav",
+      "transition": "Plano contínuo, entrada pelo olhar, saída pelo biscoito"
+    }
+  ]
+}

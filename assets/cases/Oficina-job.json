@@ -1,0 +1,1 @@
+{"name": "Oficina", "cameras": {"V": "Vertical", "H": "Horizontal"}, "audio": "Oficina.wav", "watch": ["Cabe\u00e7a", "Cabe\u00e7a.001", "Migalha", "Engrenagem.004", "Biscoito"], "out": "../results", "jobs": [["V", 32], ["H", 32], ["V", 64], ["H", 64]]}

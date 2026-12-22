@@ -1,0 +1,1 @@
+{"name": "Pupito", "cameras": {"V": "Vertical", "H": "Horizontal"}, "audio": "Pupito.wav", "watch": ["Focinho \u2022 controle", "Boca", "Bola", "Trufa", "Apoio 0", "Apoio 1", "Apoio 2", "Apoio 3"], "out": "../proof", "jobs": [["V", 360], ["H", 360]], "frames": [1, 35, 68, 92, 120, 145, 156, 164, 187, 213, 240]}
